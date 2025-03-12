@@ -7,3 +7,7 @@ The preliminary implementation of data-raw/sampleMetadata.R (https://github.com/
 5. add roxygen2 markup for all exported functions.
 
 Use this wiki space to propose design/implementation in more detail.
+
+## Data sources
+
+@Kaelyn will you document here the data sources that we can draw on?
