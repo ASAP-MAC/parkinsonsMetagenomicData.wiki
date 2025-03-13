@@ -10,4 +10,10 @@ Use this wiki space to propose design/implementation in more detail.
 
 ## Data sources
 
-@Kaelyn will you document here the data sources that we can draw on?
+**Data Processing Results**
+
+Raw pipeline output stored at gs://metagenomics-mac
+
+**Curated Metadata**
+
+Currently manually maintained at [parkinsonsManualCuration](https://github.com/ASAP-MAC/parkinsonsManualCuration), transitioning to be sourced from ODM and curation team
