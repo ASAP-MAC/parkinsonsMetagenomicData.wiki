@@ -13,6 +13,7 @@ Use this wiki space to propose design/implementation in more detail.
 **Data Processing Results**
 
 Raw pipeline output stored at gs://metagenomics-mac
+* Point to the documentation of how to find files for a given sample, provide sample code for downloading e.g. files for one dataset or all PD datasets, for a given data type.
 
 **Curated Metadata**
 
